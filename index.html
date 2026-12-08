@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinchana | Student Portfolio</title>
+  <style>
+    :root {
+      --navy: #172554;
+      --purple: #6d28d9;
+      --light: #f5f3ff;
+      --ink: #20243a;
+      --muted: #62677d;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink); background: #fbfaff; line-height: 1.6;
+    }
+    header {
+      background: var(--white); position: sticky; top: 0; z-index: 10;
+      box-shadow: 0 2px 14px rgba(23,37,84,.08);
+    }
+    nav {
+      max-width: 1080px; margin: auto; padding: 15px 22px;
+      display: flex; justify-content: space-between; align-items: center; gap: 18px;
+    }
+    .brand { color: var(--navy); font-weight: 800; font-size: 1.2rem; }
+    nav a { color: var(--ink); text-decoration: none; margin-left: 18px; font-size: .95rem; }
+    nav a:hover { color: var(--purple); }
+    .hero {
+      background: linear-gradient(130deg, #172554, #4c1d95);
+      color: white; padding: 92px 22px 86px;
+    }
+    .hero-inner { max-width: 1080px; margin: auto; }
+    .eyebrow { color: #ddd6fe; letter-spacing: 2px; text-transform: uppercase; font-size: .8rem; font-weight: bold; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.08; margin: 14px 0; }
+    .hero p { max-width: 650px; color: #e9e7ff; font-size: 1.12rem; }
+    .button {
+      display: inline-block; margin-top: 18px; padding: 12px 22px;
+      border-radius: 999px; background: white; color: var(--navy);
+      text-decoration: none; font-weight: bold;
+    }
+    main { max-width: 1080px; margin: auto; padding: 25px 22px 70px; }
+    section { padding: 48px 0 20px; }
+    h2 { color: var(--navy); font-size: 1.9rem; margin: 0 0 16px; }
+    .intro { max-width: 790px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .card {
+      background: white; border: 1px solid #e8e4f5; border-radius: 16px;
+      padding: 22px; box-shadow: 0 8px 24px rgba(23,37,84,.05);
+    }
+    .card h3 { margin: 0 0 8px; color: var(--navy); }
+    .card p { color: var(--muted); margin: 0 0 12px; }
+    .card a { color: var(--purple); font-weight: bold; text-decoration: none; }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag { background: var(--light); color: #4c1d95; padding: 8px 13px; border-radius: 999px; font-size: .92rem; }
+    .goal { background: var(--light); border-left: 5px solid var(--purple); padding: 22px; border-radius: 12px; }
+    footer { text-align: center; padding: 28px 18px; color: #e9e7ff; background: var(--navy); }
+    @media (max-width: 650px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      nav a { margin: 0 14px 0 0; }
+      .hero { padding-top: 65px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">Sinchana</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#goal">Goal</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">B.Tech CSE · 3rd Semester · REVA University</div>
+      <h1>Hello, I'm Sinchana.</h1>
+      <p>A Computer Science and Engineering student learning programming, building projects and growing my problem-solving skills one step at a time.</p>
+      <a class="button" href="#projects">Explore My Work</a>
+    </div>
+  </div>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="intro">I am a third-semester B.Tech Computer Science and Engineering student at REVA University. I am interested in technology, programming and software development. I enjoy learning new concepts, practising problem-solving and applying what I learn through academic activities. I am working to strengthen my programming fundamentals and gain practical experience.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects & Learning Activities</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>LeetCode Solutions</h3>
+          <p>A repository for organising my coding practice, recording solutions and improving my problem-solving skills.</p>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME/leetcode-solutions" target="_blank" rel="noopener">View GitHub repository →</a>
+        </article>
+        <article class="card">
+          <h3>HackerRank – 3rd Semester Portfolio</h3>
+          <p>A place to maintain my third-semester programming practice and portfolio-related academic work.</p>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME/HackerRank-3rdSem-Portfolio" target="_blank" rel="noopener">View GitHub repository →</a>
+        </article>
+        <article class="card">
+          <h3>GitHub Collaboration</h3>
+          <p>Practised working with GitHub, tracking changes and collaborating with a partner using Git tools.</p>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener">View my GitHub profile →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <p class="intro">These are the technologies and tools I am learning and practising.</p>
+      <div class="tags">
+        <span class="tag">C</span><span class="tag">C++</span><span class="tag">Java</span>
+        <span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span>
+        <span class="tag">JavaScript</span><span class="tag">MySQL</span><span class="tag">DBMS</span>
+        <span class="tag">VS Code</span><span class="tag">Git</span><span class="tag">GitHub</span>
+        <span class="tag">GitLens</span><span class="tag">Live Share</span>
+      </div>
+    </section>
+
+    <section id="goal">
+      <h2>Career Goal</h2>
+      <div class="goal">My goal is to become a skilled software developer. I want to improve my programming knowledge, build useful projects, strengthen my problem-solving abilities and gain practical experience with real-world applications.</div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="intro">You can explore my learning journey and projects through my GitHub profile. Add your preferred contact email or professional profile here before publishing.</p>
+      <p><a href="https://github.com/sinchana2128" target="_blank" rel="noopener">GitHub Profile →</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Sinchana · Student Portfolio</footer>
+</body>
+</html>
